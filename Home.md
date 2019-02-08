@@ -1,1 +1,1 @@
-Welcome to the plugin-board wiki!
+Board 플러그인에 관심을 가져주셔서 감사합니다 :)
